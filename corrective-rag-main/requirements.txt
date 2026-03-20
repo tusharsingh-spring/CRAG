@@ -1,0 +1,31 @@
+# Core dependencies
+typing-extensions>=4.8.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# LangChain core
+langchain-core>=0.1.0
+
+# LangChain HuggingFace integration (local models)
+langchain-huggingface>=0.0.1
+
+# LangChain community (contains document loaders, vectorstores, tools)
+langchain-community>=0.0.10
+
+# LangChain OpenAI integration
+langchain-openai>=0.0.2
+
+# LangGraph for graph-based workflows
+langgraph>=0.0.20
+
+# Vector store
+faiss-cpu>=1.7.4
+
+# PDF processing
+pypdf>=3.17.0
+
+# Text splitting
+langchain-text-splitters>=0.0.1
+
+# Optional but recommended for better performance
+tiktoken>=0.5.0  # for token counting
